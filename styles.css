@@ -3,3 +3,18 @@ h1 {
     font-size: 2.5em;
     color: #333;
 }
+
+.box {
+    background: #222;
+    padding: 20px;
+    width: 100%;
+    border: 2px solid #333;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.box a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+}
