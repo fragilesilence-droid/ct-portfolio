@@ -1,6 +1,6 @@
 h1 {
     font-family: 'Michroma', monospace;
-    font-size: 2.5em;
+    font-size: 2.5 em;
     color: #333;
 }
 
@@ -23,4 +23,24 @@ h1 {
     height: auto;
     display: block;
     object-fit: cover;
+}
+h1  {
+    font-family: 'Michroma', sans-serif;
+    font-size: 3rem;
+    color: transparent;
+
+    background: linear-gradient(
+        90deg,
+        #FF4FD8,
+        #2EF9B6,
+        #FF2E63,
+        #08D9D6,
+        #00F0FF,
+        #00FF6A,
+        #FF0054,
+        #00BBF9
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
 }
