@@ -1,10 +1,5 @@
-@font-face {
-    font-family: 'Interceptor';
-    src: url('fonts/Interceptor-Regular.woff2') format('woff2');
-    font-weight: 400;
-    font-style: normal;
-}
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
 
 body {
-    font-family: 'Interceptor', sans-serif;
+    font-family: 'Orbitron', sans-serif;
 }
